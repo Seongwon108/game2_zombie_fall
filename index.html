@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>미니게임 천국</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-machine">
+        <div id="main-menu">
+            <h1>🎮 게임 선택 🎮</h1>
+            <button class="menu-btn" onclick="showCharSelect()">1. 좀비 피하기 (동물)</button>
+            <button class="menu-btn" onclick="startFallGame()">2. 무한 낙하 (피카츄)</button>
+        </div>
+
+        <div id="char-select" style="display:none;">
+            <h2>캐릭터 선택</h2>
+            <div class="char-grid">
+                <button onclick="startZombieGame('🦊')">🦊 여우</button>
+                <button onclick="startZombieGame('🐻')">🐻 곰</button>
+                <button onclick="startZombieGame('🐶')">🐶 강아지</button>
+                <button onclick="startZombieGame('🐱')">🐱 고양이</button>
+            </div>
+            <button class="menu-btn" style="background:#ccc" onclick="showMainMenu()">뒤로가기</button>
+        </div>
+
+        <div id="game-stage" style="display:none;">
+            <div class="status-panel">
+                <span id="game-title">게임 중</span>
+                <span>점수: <span id="score">0</span></span>
+            </div>
+            <canvas id="gameCanvas" width="360" height="400"></canvas>
+            <div id="pause-msg">PAUSED</div>
+            
+            <div class="controls">
+                <div class="diff-box">
+                    <button onclick="setDifficulty(1)">쉬움</button>
+                    <button onclick="setDifficulty(2)">보통</button>
+                    <button onclick="setDifficulty(3)">어려움</button>
+                </div>
+                <div class="action-box">
+                    <button onclick="togglePause()">일시정지 (P)</button>
+                    <button onclick="showMainMenu()">나가기</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

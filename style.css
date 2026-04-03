@@ -1,0 +1,86 @@
+body { 
+    background: #fce4ec; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    margin: 0; 
+    font-family: 'Arial', sans-serif; 
+}
+
+#game-machine { 
+    width: 400px; 
+    background: #fff; 
+    border: 10px solid #f06292; 
+    border-radius: 40px; 
+    padding: 20px; 
+    box-shadow: 0 10px 0 #ad1457; 
+    text-align: center; 
+    position: relative; 
+}
+
+canvas { 
+    background: #e0f2f1; 
+    border: 3px solid #333; 
+    border-radius: 10px; 
+    display: block; 
+    margin: 0 auto; 
+}
+
+.menu-btn, .char-grid button { 
+    width: 100%; 
+    padding: 15px; 
+    margin: 10px 0; 
+    border: none; 
+    border-radius: 15px; 
+    background: #f8bbd0; 
+    font-weight: bold; 
+    cursor: pointer; 
+    font-size: 16px; 
+}
+
+.char-grid { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 10px; 
+}
+
+.status-panel { 
+    display: flex; 
+    justify-content: space-between; 
+    margin-bottom: 10px; 
+    font-weight: bold; 
+}
+
+.diff-box, .action-box { 
+    display: flex; 
+    justify-content: center; 
+    gap: 5px; 
+    margin-top: 10px; 
+}
+
+#pause-msg { 
+    position: absolute; 
+    top: 50%; 
+    left: 50%; 
+    transform: translate(-50%, -50%); 
+    background: white; 
+    padding: 10px 20px; 
+    border: 3px solid #f06292; 
+    display: none; 
+    font-weight: bold; 
+    z-index: 100; 
+}
+
+button:hover { 
+    opacity: 0.8; 
+    background: #f48fb1; 
+}
+
+.diff-box button {
+    background: #80deea;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
